@@ -2,7 +2,7 @@ namespace ml_logistic;
 
 import std;
 import math;
-import .internal.core;
+import .internal.ml_logistic_core;
 
 struct LogisticPred {
     ok:    bool = false,
@@ -28,7 +28,7 @@ fn probability(w: const f64[:], x: const f64[:], bias: f64, thresh: f64) -> Logi
     }
     var z = bias;
     for i in 0..n { z += w[i] * x[i]; }
-    let p = core::stable_sigmoid(z);
+    let p = ml_logistic_core::stable_sigmoid(z);
     let lbl: i64 = if p >= thresh { 1 } else { 0 };
     return LogisticPred { ok: true, rc: 0, logit: z, prob: p, label: lbl };
 }

@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_logistic_core;
 
 import std;
 import math;
