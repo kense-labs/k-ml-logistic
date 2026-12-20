@@ -1,6 +1,6 @@
 # k-ml-logistic
 
-K1686 · 逻辑回归 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1686 · 逻辑回归 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 数值稳定逻辑回归 Sigmoid 概率预测器，保证输出概率位于 (0, 1) 并校验分类阈值与维度。
 
@@ -11,7 +11,7 @@ K1686 · 逻辑回归 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_logistic;`：
 
 ```sh
-k add kense-labs/k-ml-logistic --version "^0.1.0"
+k add kense-labs/k-ml-logistic --version "^0.1.1"
 k lock
 k audit
 ```
