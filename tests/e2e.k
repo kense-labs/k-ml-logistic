@@ -15,5 +15,11 @@ fn main() {
     let xneg = [-20.0, 20.0];
     let rn = ml_logistic::probability(w[..], xneg[..], 0.0, 0.5);
     assert(rn.ok && rn.prob >= 0.0 && rn.prob < 1.0e-6 && rn.label == 0);
+
+    let x1 = [1.0];
+    let b1 = ml_logistic::probability(w[..], x1[..], 0.0, 0.5);
+    assert(!b1.ok && b1.rc == 1);
+    assert(ml_logistic::logistic_diagnostic(0) == "ok");
+    assert(ml_logistic::logistic_diagnostic(1) == "feature dimension mismatch");
     print("E2E OK");
 }
