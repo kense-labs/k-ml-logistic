@@ -3,7 +3,7 @@ namespace ml_logistic_core;
 import std;
 import math;
 
-fn stable_sigmoid(z: f64) -> f64 {
+inline fn stable_sigmoid(z: f64) -> f64 {
     if z >= 0.0 {
         return 1.0 / (1.0 + exp(-z));
     }

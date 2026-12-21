@@ -12,13 +12,13 @@ struct LogisticPred {
     label: i64  = 0,
 }
 
-fn logistic_diagnostic(rc: i64) -> const u8[:] {
+inline fn logistic_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "feature dimension mismatch"; }
     return "classification threshold must be in (0, 1)";
 }
 
-fn probability(w: const f64[:], x: const f64[:], bias: f64, thresh: f64) -> LogisticPred {
+inline fn probability(w: const f64[:], x: const f64[:], bias: f64, thresh: f64) -> LogisticPred {
     let n = w.len;
     if n < 1 || x.len != n {
         return LogisticPred { ok: false, rc: 1, .. };
